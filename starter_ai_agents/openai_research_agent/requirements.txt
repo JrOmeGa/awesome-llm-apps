@@ -5,3 +5,7 @@ uuid
 pydantic
 python-dotenv
 asyncio
+agno>=2.2.10
+anthropic
+duckduckgo-search
+ddgs
